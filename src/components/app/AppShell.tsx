@@ -38,7 +38,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           </div>
           <nav className="flex gap-6" aria-label="Seções">
             <Link to="/" className={ABA} activeProps={{ className: ABA_ATIVA }} activeOptions={{ exact: true }}>
-              <PackagePlus className="size-4" /> Nova carga
+              <PackagePlus className="size-4" /> Nova carga da Ninfa
             </Link>
             <Link to="/historico" className={ABA} activeProps={{ className: ABA_ATIVA }}>
               <History className="size-4" /> Histórico
